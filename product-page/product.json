@@ -5,8 +5,8 @@
   "legacySlug": "desktop-entry-manager",
   "legacyHash": "deepin-desktop-manager",
   "kind": "Desktop entry manager",
-  "summary": "Manage desktop entries on Linux.",
-  "description": "A Linux desktop application for managing .desktop entries. The v0.2.0 GitHub release provides a Debian package.",
+  "summary": "See, edit, and organize the launchers behind your desktop.",
+  "description": "Folio makes Linux .desktop launchers easier to manage: scan their source directories, inspect overrides, edit or create entries, and back up a launcher before deleting it.",
   "color": "#e5a2bd",
   "screen": "folio",
   "release": "https://github.com/fzf54122/folio-launcher/releases/tag/v0.2.0",
@@ -41,7 +41,8 @@
     ],
     "commandLabel": "Install dependencies at the repository root and start development mode; see releases for deb installation"
   },
-  "command": "npm install\nnpm run dev",
+  "command": "sudo dpkg -i deepin-desktop-manager_<version>_amd64.deb\nsudo apt-get install -f",
+  "commandLabel": "Install the Debian package from the v0.2.0 release; run apt-get install -f if dependencies are missing",
   "preserve": [
     "deepin-desktop-manager",
     "desktop-manager"

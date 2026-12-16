@@ -2,7 +2,7 @@
   "folio-launcher": {
     "slug": "folio-launcher",
     "repo": "folio-launcher",
-    "defaultLanguage": "zh",
+    "defaultLanguage": "en",
     "zh": {
       "name": "Folio",
       "kind": "桌面启动项管理器",

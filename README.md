@@ -20,7 +20,7 @@ Deepin / Linux 桌面 `.desktop` 文件图形化管理工具：扫描、编辑�
 
 ## 安装
 
-从 [Releases](https://github.com/fzf54122/deepin-desktop-manager/releases) 下载 deb 包安装：
+从 [Releases](https://github.com/fzf54122/folio-launcher/releases) 下载 deb 包安装：
 
 ```bash
 sudo dpkg -i deepin-desktop-manager_<version>_amd64.deb

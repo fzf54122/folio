@@ -13,7 +13,30 @@
         "表单编辑与源码视图保留未编辑字段",
         "系统文件只读，新建启动项写入用户目录"
       ],
-      "commandLabel": "在仓库根目录安装依赖并启动开发模式；deb 安装见发布页"
+      "commandLabel": "在仓库根目录安装依赖并启动开发模式；deb 安装见发布页",
+      "operations": [
+        {
+          "id": "scan",
+          "title": "查看启动器覆盖关系",
+          "body": "打开应用，扫描用户、系统与 Flatpak 导出目录，列表遵循 XDG union 语义。",
+          "code": "~/.local/share/applications\n/usr/share/applications",
+          "note": "编辑前先查看标注的覆盖关系。以上为应用扫描的路径，不是待执行命令。 · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+        },
+        {
+          "id": "edit",
+          "title": "无需提权编辑",
+          "body": "使用表单编辑常用字段，或通过源码视图直接修改。系统项会引导复制到用户目录。",
+          "code": "Select launcher → copy to user directory → edit → save\n选择启动器 → 复制到用户目录 → 编辑 → 保存",
+          "note": "表单外的本地化 Name 和 Desktop Actions 原样保留，不直接修改 /usr/share 下的文件。 · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+        },
+        {
+          "id": "manage",
+          "title": "新建与备份删除",
+          "body": "通过模板向导新建启动器，固定写入用户目录；删除前会自动备份。",
+          "code": "~/.local/share/applications\n~/.local/share/desktop-manager/backup/",
+          "note": "第一个路径为用户启动器目录，第二个为删除备份目录。确认删除前请核对所选文件。 · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+        }
+      ]
     },
     "en": {
       "name": "Folio",
@@ -25,7 +48,30 @@
         "Form and source editing preserve untouched fields",
         "System files stay read-only; new entries go to the user directory"
       ],
-      "commandLabel": "Install dependencies at the repository root and start development mode; see releases for deb installation"
+      "commandLabel": "Install dependencies at the repository root and start development mode; see releases for deb installation",
+      "operations": [
+        {
+          "id": "scan",
+          "title": "Find launcher overrides",
+          "body": "Open the app and scan user, system, and Flatpak export paths. The list follows XDG union semantics.",
+          "code": "~/.local/share/applications\n/usr/share/applications",
+          "note": "Review the marked override relationship before choosing a launcher to edit. These paths are inspected by the app, not commands to execute. · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+        },
+        {
+          "id": "edit",
+          "title": "Edit without elevating privileges",
+          "body": "Use the form for common fields or the source view for direct edits. System entries guide you to a user-directory copy.",
+          "code": "Select launcher → copy to user directory → edit → save\n选择启动器 → 复制到用户目录 → 编辑 → 保存",
+          "note": "Localized Name values and Desktop Actions not represented in the form are preserved. Files under /usr/share are not edited directly. · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+        },
+        {
+          "id": "manage",
+          "title": "Create and remove safely",
+          "body": "Create a launcher with the template wizard; new launchers are written to the user directory. Deleting an entry first creates a backup.",
+          "code": "~/.local/share/applications\n~/.local/share/desktop-manager/backup/",
+          "note": "The first path holds user launchers; the second holds deletion backups. Review the selected file before confirming removal. · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+        }
+      ]
     },
     "command": "npm install\nnpm run dev",
     "docs": "https://github.com/fzf54122/folio-launcher/blob/main/README.md",

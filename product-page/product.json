@@ -1,0 +1,75 @@
+{
+  "name": "Folio",
+  "slug": "folio-launcher",
+  "repo": "folio-launcher",
+  "legacySlug": "desktop-entry-manager",
+  "legacyHash": "deepin-desktop-manager",
+  "kind": "Desktop entry manager",
+  "summary": "Manage desktop entries on Linux.",
+  "description": "A Linux desktop application for managing .desktop entries. The v0.2.0 GitHub release provides a Debian package.",
+  "color": "#e5a2bd",
+  "screen": "folio",
+  "release": "https://github.com/fzf54122/folio-launcher/releases/tag/v0.2.0",
+  "docs": "https://github.com/fzf54122/folio-launcher/blob/main/README.md",
+  "features": [
+    "Desktop-entry GUI",
+    "Debian package available from the v0.2.0 release",
+    "Linux / Deepin project; the README has no screenshots"
+  ],
+  "defaultLanguage": "zh",
+  "zh": {
+    "name": "Folio",
+    "kind": "桌面启动项管理器",
+    "summary": "把 Linux 桌面启动项整理清楚。",
+    "description": "面向 Deepin / Linux 的 .desktop 文件图形化管理工具，可扫描多个目录、编辑和新建启动项，并在删除前自动备份。",
+    "features": [
+      "按 XDG 规则扫描并标注启动项覆盖关系",
+      "表单编辑与源码视图保留未编辑字段",
+      "系统文件只读，新建启动项写入用户目录"
+    ],
+    "commandLabel": "在仓库根目录安装依赖并启动开发模式；deb 安装见发布页"
+  },
+  "en": {
+    "name": "Folio",
+    "kind": "Desktop entry manager",
+    "summary": "Bring order to Linux desktop entries.",
+    "description": "A graphical .desktop file manager for Deepin and Linux. Scan multiple directories, edit and create launchers, and automatically back up entries before deletion.",
+    "features": [
+      "XDG-aware scanning with override relationships",
+      "Form and source editing preserve untouched fields",
+      "System files stay read-only; new entries go to the user directory"
+    ],
+    "commandLabel": "Install dependencies at the repository root and start development mode; see releases for deb installation"
+  },
+  "command": "npm install\nnpm run dev",
+  "preserve": [
+    "deepin-desktop-manager",
+    "desktop-manager"
+  ],
+  "locales": {
+    "zh": {
+      "name": "Folio",
+      "kind": "桌面启动项管理器",
+      "summary": "把 Linux 桌面启动项整理清楚。",
+      "description": "面向 Deepin / Linux 的 .desktop 文件图形化管理工具，可扫描多个目录、编辑和新建启动项，并在删除前自动备份。",
+      "features": [
+        "按 XDG 规则扫描并标注启动项覆盖关系",
+        "表单编辑与源码视图保留未编辑字段",
+        "系统文件只读，新建启动项写入用户目录"
+      ],
+      "commandLabel": "在仓库根目录安装依赖并启动开发模式；deb 安装见发布页"
+    },
+    "en": {
+      "name": "Folio",
+      "kind": "Desktop entry manager",
+      "summary": "Bring order to Linux desktop entries.",
+      "description": "A graphical .desktop file manager for Deepin and Linux. Scan multiple directories, edit and create launchers, and automatically back up entries before deletion.",
+      "features": [
+        "XDG-aware scanning with override relationships",
+        "Form and source editing preserve untouched fields",
+        "System files stay read-only; new entries go to the user directory"
+      ],
+      "commandLabel": "Install dependencies at the repository root and start development mode; see releases for deb installation"
+    }
+  }
+}

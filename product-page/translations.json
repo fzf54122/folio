@@ -6,7 +6,7 @@
     "zh": {
       "name": "Folio",
       "kind": "桌面启动项管理器",
-      "summary": "看清桌面启动项从哪里来，再安心整理。",
+      "summary": "看清启动项，安心整理。",
       "description": "Folio 让 Linux .desktop 启动项更易管理：扫描来源目录、查看覆盖关系、编辑或新建条目，并在删除前备份启动项。",
       "features": [
         "按 XDG 规则扫描并标注启动项覆盖关系",
@@ -41,7 +41,7 @@
     "en": {
       "name": "Folio",
       "kind": "Desktop entry manager",
-      "summary": "See, edit, and organize the launchers behind your desktop.",
+      "summary": "Bring order to app launchers.",
       "description": "Folio makes Linux .desktop launchers easier to manage: scan their source directories, inspect overrides, edit or create entries, and back up a launcher before deleting it.",
       "features": [
         "XDG-aware scanning with override relationships",

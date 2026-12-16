@@ -5,7 +5,7 @@
   "legacySlug": "desktop-entry-manager",
   "legacyHash": "deepin-desktop-manager",
   "kind": "Desktop entry manager",
-  "summary": "See, edit, and organize the launchers behind your desktop.",
+  "summary": "Bring order to app launchers.",
   "description": "Folio makes Linux .desktop launchers easier to manage: scan their source directories, inspect overrides, edit or create entries, and back up a launcher before deleting it.",
   "color": "#e5a2bd",
   "screen": "folio",
@@ -20,7 +20,7 @@
   "zh": {
     "name": "Folio",
     "kind": "桌面启动项管理器",
-    "summary": "把 Linux 桌面启动项整理清楚。",
+    "summary": "看清启动项，安心整理。",
     "description": "面向 Deepin / Linux 的 .desktop 文件图形化管理工具，可扫描多个目录、编辑和新建启动项，并在删除前自动备份。",
     "features": [
       "按 XDG 规则扫描并标注启动项覆盖关系",
@@ -32,7 +32,7 @@
   "en": {
     "name": "Folio",
     "kind": "Desktop entry manager",
-    "summary": "Bring order to Linux desktop entries.",
+    "summary": "Bring order to app launchers.",
     "description": "A graphical .desktop file manager for Deepin and Linux. Scan multiple directories, edit and create launchers, and automatically back up entries before deletion.",
     "features": [
       "XDG-aware scanning with override relationships",
@@ -51,7 +51,7 @@
     "zh": {
       "name": "Folio",
       "kind": "桌面启动项管理器",
-      "summary": "把 Linux 桌面启动项整理清楚。",
+      "summary": "看清启动项，安心整理。",
       "description": "面向 Deepin / Linux 的 .desktop 文件图形化管理工具，可扫描多个目录、编辑和新建启动项，并在删除前自动备份。",
       "features": [
         "按 XDG 规则扫描并标注启动项覆盖关系",
@@ -63,7 +63,7 @@
     "en": {
       "name": "Folio",
       "kind": "Desktop entry manager",
-      "summary": "Bring order to Linux desktop entries.",
+      "summary": "Bring order to app launchers.",
       "description": "A graphical .desktop file manager for Deepin and Linux. Scan multiple directories, edit and create launchers, and automatically back up entries before deletion.",
       "features": [
         "XDG-aware scanning with override relationships",

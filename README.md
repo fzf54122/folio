@@ -1,10 +1,14 @@
-# deepin-desktop-manager
+<p align="center">
+  <img src="build/icons/128x128.png" width="96" height="96" alt="Folio 图标">
+</p>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Deepin-orange)
-![Electron](https://img.shields.io/badge/Electron-22-47848F)
+# 🗂️ Folio
 
-Deepin / Linux 桌面 `.desktop` 文件图形化管理工具：扫描、编辑、新建、删除多路径下的 desktop 文件。
+**应用菜单里有两个同名入口，该改哪一个？**
+
+Folio 集中显示 Deepin 和其他 Linux 桌面上的 `.desktop` 文件，标明用户目录、系统目录和 Flatpak 导出目录之间的覆盖关系。想换图标或改启动命令，可以编辑用户副本，保留系统原件。删除前会自动备份。
+
+[产品页](https://fzf54122.github.io/folio/) · [安装](#安装) · [功能](#功能) · [开发](#开发) · [作品集](https://fzf54122.github.io/)
 
 ## 功能
 
@@ -14,13 +18,9 @@ Deepin / Linux 桌面 `.desktop` 文件图形化管理工具：扫描、编辑�
 - **删除**：删除前自动备份到 `~/.local/share/desktop-manager/backup/`
 - **系统文件只读**：`/usr/share` 下的文件不直接改，引导复制到用户目录（union 覆盖系统项），避免提权风险
 
-## 截图
-
-> TODO: 补充运行截图
-
 ## 安装
 
-从 [Releases](https://github.com/fzf54122/folio-launcher/releases) 下载 deb 包安装：
+从 [Releases](https://github.com/fzf54122/folio/releases) 下载 deb 包安装：
 
 ```bash
 sudo dpkg -i deepin-desktop-manager_<version>_amd64.deb
@@ -50,6 +50,6 @@ Electron 22（兼容 deepin 20.9 的 glibc 2.28）+ electron-vite + Vue 3 + Naiv
 
 **Plank / Dock 图标模糊或无法固定**：deb 包内 desktop 文件的 `StartupWMClass` 必须与 Electron 实际窗口类一致（本应用为 `deepin-desktop-manager`）。若安装旧版本后出现图标异常，可手动修正 `/opt/desktop-manager` 下或 `/usr/share/applications/deepin-desktop-manager.desktop` 中的 `StartupWMClass` 字段，然后重启 Plank（`pkill plank && nohup plank &`）。
 
-## License
+## 许可证
 
 [MIT](LICENSE)

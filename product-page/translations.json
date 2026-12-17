@@ -1,40 +1,40 @@
 {
-  "folio-launcher": {
-    "slug": "folio-launcher",
-    "repo": "folio-launcher",
+  "folio": {
+    "slug": "folio",
+    "repo": "folio",
     "defaultLanguage": "en",
     "zh": {
       "name": "Folio",
-      "kind": "桌面启动项管理器",
-      "summary": "看清启动项，安心整理。",
-      "description": "Folio 让 Linux .desktop 启动项更易管理：扫描来源目录、查看覆盖关系、编辑或新建条目，并在删除前备份启动项。",
+      "kind": "桌面应用启动器管理",
+      "summary": "理清应用入口，轻松整理桌面。",
+      "description": "集中管理 Linux .desktop 应用启动器。查看文件来源和覆盖关系，编辑常用字段或源码，创建新入口，并在删除前自动备份。",
       "features": [
-        "按 XDG 规则扫描并标注启动项覆盖关系",
-        "表单编辑与源码视图保留未编辑字段",
-        "系统文件只读，新建启动项写入用户目录"
+        "扫描用户、系统与 Flatpak 目录，标注同名覆盖",
+        "表单保存保留未编辑字段、本地化名称与动作",
+        "系统项复制到用户目录编辑，无需提权"
       ],
-      "commandLabel": "在仓库根目录安装依赖并启动开发模式；deb 安装见发布页",
+      "commandLabel": "从源码启动，或安装发布页的 Linux deb 包",
       "operations": [
         {
           "id": "scan",
-          "title": "查看启动器覆盖关系",
-          "body": "打开应用，扫描用户、系统与 Flatpak 导出目录，列表遵循 XDG union 语义。",
+          "title": "找出应用入口的来源",
+          "body": "扫描用户、系统与 Flatpak 导出目录，查看同名启动器由哪个目录中的文件生效。",
           "code": "~/.local/share/applications\n/usr/share/applications",
-          "note": "编辑前先查看标注的覆盖关系。以上为应用扫描的路径，不是待执行命令。 · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+          "note": "以上是扫描路径示例，不是命令。用户目录中的同名文件优先于系统文件。"
         },
         {
           "id": "edit",
           "title": "无需提权编辑",
-          "body": "使用表单编辑常用字段，或通过源码视图直接修改。系统项会引导复制到用户目录。",
-          "code": "Select launcher → copy to user directory → edit → save\n选择启动器 → 复制到用户目录 → 编辑 → 保存",
-          "note": "表单外的本地化 Name 和 Desktop Actions 原样保留，不直接修改 /usr/share 下的文件。 · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+          "body": "用表单修改名称、命令和图标，或直接编辑源码。系统项先复制到用户目录再修改。",
+          "code": "选择系统项 → 复制到用户目录 → 编辑 → 保存",
+          "note": "表单保存保留未编辑的本地化 Name 和 Desktop Actions；不会直接修改 /usr/share 下的文件。"
         },
         {
           "id": "manage",
-          "title": "新建与备份删除",
-          "body": "通过模板向导新建启动器，固定写入用户目录；删除前会自动备份。",
+          "title": "新建入口，留好备份",
+          "body": "通过模板向导创建启动器，写入用户应用目录。删除已有条目前，自动保存备份。",
           "code": "~/.local/share/applications\n~/.local/share/desktop-manager/backup/",
-          "note": "第一个路径为用户启动器目录，第二个为删除备份目录。确认删除前请核对所选文件。 · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+          "note": "第一个路径存放新建启动器，第二个存放备份。删除前请核对所选文件；移除用户覆盖项后，系统原项可能重新生效。"
         }
       ]
     },
@@ -42,43 +42,70 @@
       "name": "Folio",
       "kind": "Desktop entry manager",
       "summary": "Bring order to app launchers.",
-      "description": "Folio makes Linux .desktop launchers easier to manage: scan their source directories, inspect overrides, edit or create entries, and back up a launcher before deleting it.",
+      "description": "Manage Linux .desktop app launchers in one place. See where entries come from and which files take precedence, edit fields or source, create new launchers, and back up entries before deletion.",
       "features": [
-        "XDG-aware scanning with override relationships",
-        "Form and source editing preserve untouched fields",
-        "System files stay read-only; new entries go to the user directory"
+        "Scan user, system, and Flatpak directories with override markers",
+        "Form saves preserve untouched fields, localized names, and actions",
+        "Edit system entries through user copies, without elevated privileges"
       ],
-      "commandLabel": "Install dependencies at the repository root and start development mode; see releases for deb installation",
+      "commandLabel": "Run from source or install the Linux deb package from releases",
       "operations": [
         {
           "id": "scan",
-          "title": "Find launcher overrides",
-          "body": "Open the app and scan user, system, and Flatpak export paths. The list follows XDG union semantics.",
+          "title": "Find where launchers come from",
+          "body": "Scan user, system, and Flatpak export directories to see which copy takes precedence when filenames match.",
           "code": "~/.local/share/applications\n/usr/share/applications",
-          "note": "Review the marked override relationship before choosing a launcher to edit. These paths are inspected by the app, not commands to execute. · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+          "note": "These are sample scan paths, not commands. A matching file in the user directory takes precedence over the system copy."
         },
         {
           "id": "edit",
           "title": "Edit without elevating privileges",
-          "body": "Use the form for common fields or the source view for direct edits. System entries guide you to a user-directory copy.",
-          "code": "Select launcher → copy to user directory → edit → save\n选择启动器 → 复制到用户目录 → 编辑 → 保存",
-          "note": "Localized Name values and Desktop Actions not represented in the form are preserved. Files under /usr/share are not edited directly. · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+          "body": "Change names, commands, and icons in the form, or edit the source directly. Copy system entries to your user directory before editing.",
+          "code": "Select system entry → copy to user directory → edit → save",
+          "note": "Form saves preserve untouched localized Name values and Desktop Actions. Files under /usr/share are not edited directly."
         },
         {
           "id": "manage",
-          "title": "Create and remove safely",
-          "body": "Create a launcher with the template wizard; new launchers are written to the user directory. Deleting an entry first creates a backup.",
+          "title": "Create launchers, keep backups",
+          "body": "Use the template wizard to create launchers in your user applications directory. Existing entries are backed up before deletion.",
           "code": "~/.local/share/applications\n~/.local/share/desktop-manager/backup/",
-          "note": "The first path holds user launchers; the second holds deletion backups. Review the selected file before confirming removal. · This is a documented example, not live page output. / 此处为文档示例，不是页面实时输出。"
+          "note": "The first path holds new launchers; the second holds backups. Check the selected file before deletion. Removing a user override may reveal the original system entry again."
         }
       ]
     },
-    "command": "npm install\nnpm run dev",
-    "docs": "https://github.com/fzf54122/folio-launcher/blob/main/README.md",
-    "release": "https://github.com/fzf54122/folio-launcher/releases/tag/v0.2.0",
+    "command": "git clone https://github.com/fzf54122/folio.git\ncd folio\nnpm install\nnpm run dev",
+    "setupMethods": [
+      {
+        "id": "source",
+        "label": {
+          "zh": "从源码启动",
+          "en": "Run from source"
+        },
+        "code": "git clone https://github.com/fzf54122/folio.git\ncd folio\nnpm install\nnpm run dev",
+        "hint": {
+          "zh": "需要 Node.js、npm 与 Linux 图形桌面；运行时依赖 libnotify4。此方式启动开发模式，不安装系统包。",
+          "en": "Requires Node.js, npm, and a Linux graphical desktop, with libnotify4 available at runtime. Starts development mode without installing a system package."
+        }
+      },
+      {
+        "id": "deb",
+        "label": {
+          "zh": "安装发布包",
+          "en": "Install the release"
+        },
+        "code": "sudo dpkg -i ./deepin-desktop-manager_0.2.0_amd64.deb",
+        "hint": {
+          "zh": "先从发布页下载 v0.2.0 的 amd64 deb 包，再在下载目录执行。适用于兼容的 Debian 系 Linux x64；若提示缺少依赖，按 README 执行 sudo apt-get install -f。安装后从应用菜单启动。",
+          "en": "Download the v0.2.0 amd64 deb from the release page, then run in its download directory. For compatible Debian-based Linux x64 systems. If dependencies are missing, follow the README with sudo apt-get install -f. Launch from the applications menu after installation."
+        }
+      }
+    ],
+    "docs": "https://github.com/fzf54122/folio/blob/main/README.md",
+    "release": "https://github.com/fzf54122/folio/releases/tag/v0.2.0",
     "preserve": [
       "deepin-desktop-manager",
       "desktop-manager"
-    ]
+    ],
+    "license": "https://github.com/fzf54122/folio/blob/main/LICENSE"
   }
 }
